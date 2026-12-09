@@ -43,7 +43,7 @@ Il ruolo di amministratore locale del proprio PC comporta specifiche responsabil
 - di rispettare i regolamenti di rete di Ateneo.
 
 Per ottenere il ruolo di **amministratore locale** del tuo pc devi aver approvato la pratica di assunzione di responsabilità come **gestore** del PC sul sito web https://ads.unimore.it
-Se la pratica non è presente, puoi scrivere agli amministratori di sistema indicando l'hostname del PC. A partire dal giorno successivo potrai approvare la pratica su https://ads.unimore.it e, successivamente, l'amministratore di sistema ti fornirà via email le istruzioni per diventare amministratore locale del PC. Ricorda che puoi diventare amministratore del proprio PC ma devi avere le competenze per poter gestire questo ruolo e devi assumerti le responsabilità che ne conseguono.
+Se la pratica non è presente, puoi scrivere agli amministratori di sistema indicando l'hostname del PC poi, a partire dal giorno successivo, potrai approvare la pratica su https://ads.unimore.it e, successivamente, l'amministratore di sistema ti fornirà via email le istruzioni per diventare amministratore locale del PC. **Chiedi di diventare amministratore del tuo PC solo se hai le competenze per poter gestire questo ruolo e le responsabilità che ne conseguono**.
 
 Al primo accesso sarà obbligatorio modificare la password predefinita. La nuova password avrà una validità di 180 giorni.
 
