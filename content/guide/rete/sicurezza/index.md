@@ -42,7 +42,8 @@ Il ruolo di amministratore locale del proprio PC comporta specifiche responsabil
 - di sollevare da ogni responsabilità in materia di sicurezza informatica gli amministratori di sistema e il Direttore del Dipartimento di Scienze Chimiche e Geologiche;
 - di rispettare i regolamenti di rete di Ateneo.
 
-La richiesta deve essere presentata compilando il modulo [Assegnazione o rimozione del ruolo di amministratore locale](https://docs.google.com/forms/d/e/1FAIpQLScbFN3aQsTdN6Uuz96SLgBUsm5MaAdNfy-B7Sc19oiJXGcxpg/viewform?usp=sf_link). Una volta approvata la richiesta, verranno fornite le credenziali temporanee di un account locale appartenente al gruppo “Administrators”.
+Per ottenere il ruolo di **amministratore locale** del tuo pc devi aver approvato la pratica di assunzione di responsabilità come **gestore** del PC sul sito web https://ads.unimore.it
+Se la pratica non è presente, puoi scrivere agli amministratori di sistema indicando l'hostname del PC. A partire dal giorno successivo potrai approvare la pratica su https://ads.unimore.it e, successivamente, l'amministratore di sistema ti fornirà via email le istruzioni per diventare amministratore locale del PC. Ricorda che puoi diventare amministratore del proprio PC ma devi avere le competenze per poter gestire questo ruolo e devi assumerti le responsabilità che ne conseguono.
 
 Al primo accesso sarà obbligatorio modificare la password predefinita. La nuova password avrà una validità di 180 giorni.
 
