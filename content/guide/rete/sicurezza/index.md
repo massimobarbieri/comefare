@@ -34,13 +34,7 @@ Per il Dipartimento di Scienze Chimiche e Geologiche, il Referente di Sicurezza 
 
 ## Amministratore locale del proprio PC
 
-Il ruolo di amministratore locale del proprio PC comporta specifiche responsabilità. Per ottenerlo, è necessario compilare un modulo di assunzione di responsabilità, dichiarando:
-
-- di possedere le competenze necessarie per svolgere in autonomia il ruolo di amministratore locale;
-- di assumersi la piena responsabilità delle politiche di sicurezza del PC, impegnandosi ad applicare e rispettare le misure previste dalla normativa vigente e le disposizioni di Ateneo, con riferimento a [AgID](https://www.agid.gov.it) e al sito [Sicurezza ICT di UNIMORE](https://www.sicurezzaict.unimore.it/);
-- di aver preso visione delle misure di sicurezza adottate dal Dipartimento di Scienze Chimiche e Geologiche e dall’Università degli Studi di Modena e Reggio Emilia (UNIMORE);
-- di sollevare da ogni responsabilità in materia di sicurezza informatica gli amministratori di sistema e il Direttore del Dipartimento di Scienze Chimiche e Geologiche;
-- di rispettare i regolamenti di rete di Ateneo.
+Il ruolo di amministratore locale del proprio PC comporta specifiche responsabilità legate alla sicurezza informatica del dispositivo.
 
 Per ottenere il ruolo di amministratore locale del tuo PC, devi prima approvare la pratica di assunzione di responsabilità come gestore del PC su [ads.unimore.it](https://ads.unimore.it).
 
